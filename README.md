@@ -20,7 +20,7 @@ This repository contains the complete implementation, exploratory data analysis,
 ├── Task1_eda_prime.ipynb                      # Task 1: Exploratory Data Analysis & visualization on the Prime subset
 ├── Task2a_Subgraph_retrieval.ipynb            # Task 2a: Subgraph retrieval pipeline & evaluation (F2, Hit@1, Recall@20)
 └── Task2b_KGQA.ipynb                          # Task 2b: Knowledge Graph Question Answering & evaluation (EM PRF, ROUGE PRF)
-
+```
 ## 2. Dataset Overview (PrimeKG Subset)
  - Detailed in RITEK data subset link
 
